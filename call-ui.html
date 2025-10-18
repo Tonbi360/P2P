@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>P2P Audio Call</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>P2P Audio Call</h1>
+
+    <!-- Call Status & Timer -->
+    <div class="call-info">
+      <div id="status">Status: Idle</div>
+      <canvas id="waveform" width="400" height="80"></canvas>
+    </div>
+
+    <!-- Audio elements -->
+    <div class="audio-container">
+      <div>
+        <h3>Local Audio</h3>
+        <audio id="localAudio" autoplay muted></audio>
+      </div>
+      <div>
+        <h3>Remote Audio</h3>
+        <audio id="remoteAudio" autoplay></audio>
+      </div>
+    </div>
+
+    <!-- Call buttons -->
+    <div class="buttons-container">
+      <button id="startBtn">Start Microphone</button>
+      <button id="createOfferBtn" disabled>Call (Create Offer)</button>
+      <button id="createAnswerBtn" disabled>Answer Call</button>
+      <!-- Dynamic buttons will be appended here -->
+    </div>
+
+    <!-- Theme & Font selectors -->
+    <div class="settings">
+      <label for="themeSelect">Theme:</label>
+      <select id="themeSelect">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+
+      <label for="fontSelect">Font:</label>
+      <select id="fontSelect">
+        <option value="Arial, sans-serif">Default</option>
+        <option value="'Roboto', sans-serif">Roboto</option>
+        <option value="'Montserrat', sans-serif">Montserrat</option>
+        <option value="'Courier New', monospace">Courier</option>
+      </select>
+    </div>
+  </div>
+
+  <script src="p2p-audio-call.js"></script>
+</body>
+</html>
+
